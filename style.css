@@ -1,0 +1,557 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #000;
+}
+
+
+body {
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.header {
+    color: white;
+    position: absolute;
+    right: 30px;
+    padding: 10px;
+    gap: 50px;
+    list-style: none;
+    display: flex;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+}
+.live{
+    text-align: center;
+    color: aliceblue;
+    background-color: gray;
+    border-radius: 30px;
+    padding: 10px 0px 10px 0px;
+    width: 5cm;
+}
+
+
+.first{
+    color: white;
+    text-align: center;
+    font-size: 7rem;
+}
+
+
+.first span{
+  display: inline-block; 
+  background: linear-gradient(to right, red, yellow, green);
+  -webkit-background-clip: text;
+  background-clip: text;        
+  -webkit-text-fill-color: transparent;
+  color: transparent;               
+}
+
+
+.every {
+  color: white;
+  font-size: 13px;
+  text-align: center;
+}
+
+
+.bigbox {
+  color: white;
+  font-size: 5rem;
+  height: 7rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+
+.bigbox div {
+  text-align: center;
+  background-color: rgb(46, 44, 44);
+  border-radius: 10px;
+  border-top: 4px solid;
+  border-image: linear-gradient(to right, black, orange, yellow, green, black) 1;
+}
+
+.bigbox div span{
+  background-color: rgb(46, 44, 44);
+  font-size: 9px;
+  position: absolute;
+  top: 39.7rem;
+}
+
+
+.box1 {
+    display: flex;
+    justify-content: center;
+    color: white;
+    white-space: nowrap;
+}
+
+.date{
+    color: aliceblue;
+    padding: 10px 0px 10px 0px;
+    width: 5cm;
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+i{
+   color: rgb(0, 251, 255);
+   height: 2rem;
+   background: none;
+}
+
+
+.box2 {
+    display: flex;
+    justify-content: center;
+}
+
+
+.about{
+    color: rgb(4, 249, 204);
+    padding: 10px 0px 10px 0px;
+    width: 5cm;
+    text-align: center;
+    margin-top: 50px;
+     background-color: rgb(78, 69, 69);
+    border-radius: 30px;
+}
+
+.second{
+    color: white;
+    text-align: center;
+    font-size: 5rem;
+    margin-top: 50px;
+}
+
+.box3 {
+    display: flex;
+    justify-content: center;
+}
+
+.celeb{
+  color: white;
+  white-space: nowrap;
+  text-align: center;
+  margin-top: 50px;
+  font-size: 13px;
+  text-align: center;
+}
+
+
+
+.full {
+ display: flex;
+}
+
+
+.right {
+  color: white;
+  margin-top: 4rem;
+  margin-left: 10rem
+}
+
+
+.right p{
+  margin-top: 3rem;
+}
+
+
+
+.under {
+  height: 100px;
+  width: 400px;
+  background-color: rgb(110, 103, 103);
+  margin-top: 3rem;
+  border-radius: 13px;
+}
+
+
+
+.under p{
+  background: none;
+  align-items: center;
+   border-top: 4px solid;
+  border-image: linear-gradient(to right, black , rgb(2, 253, 253), yellow, black) 1;
+}
+
+.box4 {
+    display: flex;
+    justify-content: center;
+}
+
+
+.up{
+    color: rgb(4, 249, 204);
+    padding: 10px 0px 10px 0px;
+    width: 5cm;
+    text-align: center;
+    background-color: rgb(78, 69, 69);
+    border-radius: 30px;
+    margin-top: 50px;
+}
+
+.third{
+    color: white;
+    text-align: center;
+    font-size: 5rem;
+    margin-top: 50px;
+}
+
+
+
+.box5 {
+    display: flex;
+    justify-content: center;
+}
+
+.mark{
+  color: white;
+  white-space: nowrap;
+  text-align: center;
+  margin-top: 50px;
+  font-size: 15px;
+  text-align: center;
+}
+
+
+
+.one{
+  margin-top: 5rem;
+   width: 300px;
+  height: 300px;
+  background-color: #292626;
+  border-radius: 15px;
+  overflow: hidden;    
+  margin-left: 5rem;      
+}
+
+.one img{
+  width: 100%;
+  height: 50%;
+  object-fit: cover;         
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+
+.one h1{
+  margin-top: 1rem;
+  background-color: #292626;
+  color: aliceblue;
+  margin-left: 2rem;  
+}
+
+
+.one p{
+  margin-top: 10px;
+  background-color: #292626;
+  color: aliceblue;
+  margin-left: 2rem;  
+}
+
+
+.one h6{
+  background-color: #292626;
+  color: white;
+  margin-left: 2rem;
+}
+
+
+.box6 {
+    display: flex;
+    justify-content: center;
+}
+
+
+.CHE{
+    color: rgb(4, 249, 204);
+    padding: 10px 0px 10px 0px;
+    width: 5cm;
+    text-align: center;
+    background-color: rgb(78, 69, 69);
+    border-radius: 30px;
+    margin-top: 50px;
+}
+
+.fourth{
+    color: white;
+    text-align: center;
+    font-size: 5rem;
+    margin-top: 50px;
+}
+
+.box7 {
+    display: flex;
+    justify-content: center;
+}
+
+.the {
+  color: white;
+  white-space: nowrap;
+  text-align: center;
+  margin-top: 50px;
+  font-size: 15px;
+  text-align: center;
+}
+
+
+.card{
+  display:flex;
+  width:500px;
+  height: 200px;
+  background:#151821;
+  border-radius:16px;
+  color:white;
+  margin-left: 6rem;
+  margin-top: 6rem;
+
+}
+
+
+.card img{ 
+  width: 190px;
+  height: 140px;
+  border-radius: 10px;
+  margin-top: 30px;
+  margin-left: 30px;
+  border: none;
+}
+
+.iner{
+  margin-left: 20px;
+  padding-top: 25px;
+  background: none;
+}
+
+.num{
+  color: #00ff9c;
+  font-size: 14px;
+  font-weight: bold;
+  background: none;
+}
+
+.iner h2{
+  margin: 8px 0;
+  font-size: 20px;
+  color: white;
+  background: none;
+}
+
+.iner p{
+  font-size: 14px;
+  color: #b5b5b5;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  background: none;
+}
+
+.btn{
+  background: #1e222d;
+  color: white;
+  border: solid whitesmoke;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.boss{
+  height: 28rem;
+  width: 30rem;
+ background-color: #151821;
+ color: aliceblue;
+ text-align: center;
+ border-radius: 13px;
+ border-top: 4px solid;
+  border-image: linear-gradient(to right, black, red, yellow, rgb(7, 230, 208), black) 1;
+}
+
+
+.box8 {
+    display: flex;
+    justify-content: center;
+    background: none;
+}
+
+
+.stay{
+    color: rgb(4, 249, 204);
+    padding: 10px 0px 10px 0px;
+    width: 5cm;
+    text-align: center;
+    background-color: rgb(78, 69, 69);
+    border-radius: 30px;
+    margin-top: 50px;
+}
+
+
+.fifth{
+    color: white;
+    text-align: center;
+    font-size: 3rem;
+    margin-top: 50px;
+    background: none;
+}
+
+
+.box9{
+    display: flex;
+    justify-content: center;
+    background: none;
+}
+
+.end {
+  color: white;
+  text-align: center;
+  margin-top: 50px;
+  font-size: 15px;
+  text-align: center;
+  background: none;
+}
+
+
+.box10{
+    display: flex;
+    justify-content: center;
+    background: none;
+}
+
+
+.email {
+    color: whitesmoke;
+    padding: 10px 0px 10px 0px;
+    width: 5cm;
+    text-align: center;
+    background-color: rgb(78, 69, 69);
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+
+.box11{
+    display: flex;
+    justify-content: center;
+    background: none;
+}
+
+
+.sub {
+    color: white;
+    padding: 10px 0px 10px 0px;
+    width: 5cm;
+    text-align: center;
+    background-color: rgb(220, 58, 9);
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-left: 1rem;
+}
+
+
+footer{
+  height: 25rem;
+  width: 100%;
+  background-color: #151821;
+  display: flex;
+  margin-top: 5rem;
+}
+
+
+.div1{
+ background: none;
+ color: white;
+}
+
+.div1 h1{
+  background: none;
+  margin-top: 3rem;
+  margin-left: 3rem;
+}
+
+.div1 p{
+  background: none;
+  margin-top: 1rem;
+  margin-left: 3rem;
+}
+
+.div1 h6{
+  background: none;
+  margin-left: 3rem;
+ margin-top: 10.8rem; 
+}
+
+.div2{
+ background: none;
+ color: white;
+ margin-left: 4rem;
+}
+
+.div2 h1{
+  background: none;
+  margin-top: 3rem;
+  margin-left: 3rem;
+}
+
+.div2 p{
+  background: none;
+  margin-top: 1rem;
+  margin-left: 3rem;
+}
+
+
+.div3{
+ background: none;
+ color: white;
+ margin-left: 4rem;
+}
+
+.div3 h1{
+  background: none;
+  margin-top: 3rem;
+  margin-left: 3rem;
+}
+
+.div3 p{
+  background: none;
+  margin-top: 1rem;
+  margin-left: 3rem;
+}
+
+
+.div4{
+ background: none;
+ color: white;
+ margin-left: 4rem;
+}
+
+.div4 h1{
+  background: none;
+  margin-top: 3rem;
+  margin-left: 3rem;
+}
+
+.div4 p{
+  background: none;
+  margin-top: 1rem;
+  margin-left: 3rem;
+}
+
+
+.div4 h6{
+  background: none;
+  margin-left: 3rem;
+ margin-top: 11.8rem;
+}
+
+
